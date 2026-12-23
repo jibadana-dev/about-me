@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080812">
+  <meta name="description" content="NEXORA — independent developer crafting thoughtful digital experiences.">
+  <title>NEXORA — Developer & Digital Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NEXORA home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#connect">Connect</a>
+      <a class="nav-cta" href="#request">Start a project <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> INDEPENDENT DEVELOPER <span class="eyebrow-line"></span> PHILIPPINES</div>
+        <h1>Ideas into<br><span class="gradient-text">experiences.</span></h1>
+        <p class="hero-lede">I design and build digital products that make complex things feel simple. Thoughtful code, purposeful design, and a little bit of magic.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="#request">Have an idea? Let's talk <span>↗</span></a></div>
+        <div class="hero-meta"><span>AVAILABLE FOR SELECT PROJECTS</span><span class="meta-separator"></span><span>2026 — PRESENT</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract glowing 3D orbital artwork">
+        <div class="art-grid"></div><div class="orbital orbital-one"></div><div class="orbital orbital-two"></div><div class="orbital orbital-three"></div>
+        <div class="core"><span>N</span></div><div class="orbit-label label-top">CREATIVE<br>ENGINEERING</div><div class="orbit-label label-bottom">BUILD / BREAK /<br>IMPROVE</div><div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+      </div>
+      <a class="scroll-cue" href="#work"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="work section-wrap section-pad" id="work">
+      <div class="section-heading reveal"><div><div class="eyebrow">01 / SELECTED WORK</div><h2>Made with <span class="gradient-text">intent.</span></h2></div><p>A few things I've built, explored, and brought to life. Replace these sample cards with your real projects.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><a class="project-visual visual-violet" href="#request" aria-label="Discuss a dashboard project"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><b>OVERVIEW / 01</b></div><div class="mock-body"><div class="mock-side"></div><div class="mock-content"><div class="mock-kpi"><span></span><span></span><span></span></div><div class="mock-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><span class="visual-index">PROJECT / 001</span></a><div class="project-info"><div><h3>Project One</h3><p>Analytics dashboard · Web app</p></div><a href="#request" class="round-arrow" aria-label="Discuss project">↗</a></div><div class="tag-row"><span>UI / UX</span><span>FRONTEND</span><span>DATA</span></div></article>
+        <article class="project-card reveal"><a class="project-visual visual-blue" href="#request" aria-label="Discuss a mobile app project"><div class="phone-mock"><div class="phone-notch"></div><div class="phone-kicker">YOUR SPACE</div><div class="phone-title">Make room<br>for what<br><em>matters.</em></div><div class="phone-pill">GET STARTED <b>↗</b></div><div class="phone-sun"></div></div><span class="visual-index">PROJECT / 002</span></a><div class="project-info"><div><h3>Project Two</h3><p>Mobile experience · Product</p></div><a href="#request" class="round-arrow" aria-label="Discuss project">↗</a></div><div class="tag-row"><span>PRODUCT</span><span>INTERACTION</span><span>MOBILE</span></div></article>
+        <article class="project-card reveal"><a class="project-visual visual-pink" href="#request" aria-label="Discuss an automation project"><div class="flow-art"><div class="flow-node node-a">INPUT <b>↘</b></div><div class="flow-node node-b">PROCESS <b>✳</b></div><div class="flow-node node-c">OUTPUT <b>↗</b></div><div class="flow-wire wire-a"></div><div class="flow-wire wire-b"></div></div><span class="visual-index">PROJECT / 003</span></a><div class="project-info"><div><h3>Project Three</h3><p>Workflow automation · Tooling</p></div><a href="#request" class="round-arrow" aria-label="Discuss project">↗</a></div><div class="tag-row"><span>AUTOMATION</span><span>SYSTEMS</span><span>TOOLS</span></div></article>
+      </div>
+      <div class="work-note"><span class="note-star">✳</span> Your project gallery starts here. Add your screenshots, links, and real project details in <code>script.js</code> and <code>index.html</code>.</div>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="about-panel reveal"><div class="about-stamp">N<span>✳</span></div><div class="eyebrow">02 / A LITTLE ABOUT ME</div><h2>Curious mind.<br><span class="gradient-text">Builder's hands.</span></h2><p class="about-lede">Hey, I'm the developer behind NEXORA. I enjoy turning rough ideas into useful, intuitive software — from the first sketch to the final interaction.</p><p class="about-small">This is your space to tell your story. Add your background, what you care about, the kind of work you love doing, and what makes your approach different.</p><div class="skill-list"><span>WEB DEVELOPMENT</span><span>UI / UX THINKING</span><span>PROBLEM SOLVING</span><span>CREATIVE TECHNOLOGY</span></div></div>
+      <div class="about-side reveal"><div class="side-orbit"><div class="side-core">N.</div><span class="side-word word-one">DESIGN</span><span class="side-word word-two">DEVELOP</span><span class="side-word word-three">DISCOVER</span></div><div class="quote-mark">“</div><p class="quote">Good software should feel less like using a tool, and more like having a superpower.</p><span class="quote-by">A PERSONAL BUILD PHILOSOPHY</span></div>
+    </section>
+
+    <section class="connect section-wrap section-pad" id="connect">
+      <div class="section-heading reveal"><div><div class="eyebrow">03 / FIND ME ELSEWHERE</div><h2>Let's stay <span class="gradient-text">connected.</span></h2></div><p>Follow along, see what I'm working on, or say hello. Add your actual social profile URLs below.</p></div>
+      <div class="social-grid reveal"><a href="https://github.com/" target="_blank" rel="noreferrer"><span class="social-icon">⌘</span><span><b>GitHub</b><small>Code & experiments</small></span><span class="social-arrow">↗</span></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span class="social-icon">in</span><span><b>LinkedIn</b><small>Professional updates</small></span><span class="social-arrow">↗</span></a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><span class="social-icon">◎</span><span><b>Instagram</b><small>Life behind the screen</small></span><span class="social-arrow">↗</span></a><a href="mailto:jibadana.dev@gmail.com"><span class="social-icon">↗</span><span><b>Email</b><small>Let's talk directly</small></span><span class="social-arrow">↗</span></a></div>
+    </section>
+
+    <section class="request section-wrap section-pad" id="request">
+      <div class="request-intro reveal"><div class="eyebrow">04 / HAVE SOMETHING IN MIND?</div><h2>Let's build<br><span class="gradient-text">your next idea.</span></h2><p>Tell me what you're imagining. I'll review the details and get back to you to discuss the next steps.</p><div class="request-aside"><span class="aside-icon">✳</span><span>Not sure exactly what you need?<br><b>That's okay — we'll figure it out together.</b></span></div></div>
+      <div class="form-shell reveal">
+        <div class="form-top"><span>PROJECT INQUIRY / NEW</span><span class="form-live"><i></i> SECURE INQUIRY</span></div>
+        <div class="progress-track"><span id="progressFill"></span></div>
+        <form id="projectForm" action="https://formsubmit.co/jibadana.dev@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New software project inquiry — NEXORA">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_next" value="">
+          <div class="form-step active" data-step="0"><div class="step-count">STEP 01 / 04</div><h3>First, what are we making?</h3><p class="step-help">Choose the closest match. We can refine the idea later.</p><div class="choice-grid">
+            <label class="choice"><input type="radio" name="Project type" value="Website / Web app" required><span class="choice-symbol">⌘</span><b>Website / Web app</b><small>Sites, platforms, dashboards</small></label>
+            <label class="choice"><input type="radio" name="Project type" value="Mobile app"><span class="choice-symbol">▯</span><b>Mobile app</b><small>Android or iOS experiences</small></label>
+            <label class="choice"><input type="radio" name="Project type" value="Desktop software"><span class="choice-symbol">▣</span><b>Desktop software</b><small>Tools for Windows or Mac</small></label>
+            <label class="choice"><input type="radio" name="Project type" value="Automation / Other"><span class="choice-symbol">✳</span><b>Automation / Other</b><small>Something custom or unique</small></label>
+          </div></div>
+          <div class="form-step" data-step="1"><div class="step-count">STEP 02 / 04</div><h3>Tell me about the idea.</h3><p class="step-help">A little context helps me understand what success looks like.</p><label class="field-label">What should the software do? <span>*</span><textarea name="Project description" rows="4" placeholder="Describe your idea, the problem it solves, or who will use it..." required></textarea></label><label class="field-label">Must-have features <small>(optional)</small><input name="Must-have features" type="text" placeholder="e.g. user login, payments, reports, booking"></label><label class="field-label">Where should it work?</label><select name="Platform"><option value="Not sure yet">Not sure yet</option><option>Web / browser</option><option>Android</option><option>iOS</option><option>Windows / Mac</option><option>Multiple platforms</option></select></div>
+          <div class="form-step" data-step="2"><div class="step-count">STEP 03 / 04</div><h3>Let's talk practicalities.</h3><p class="step-help">These details help set realistic expectations.</p><label class="field-label">Estimated budget <small>(optional)</small><select name="Estimated budget"><option value="Not sure yet">Not sure yet</option><option>Below ₱5,000</option><option>₱5,000 – ₱15,000</option><option>₱15,000 – ₱30,000</option><option>₱30,000 – ₱60,000</option><option>₱60,000+</option><option>Let's discuss</option></select></label><label class="field-label">Ideal timeline <small>(optional)</small><select name="Timeline"><option value="Flexible / Let's discuss">Flexible / Let's discuss</option><option>As soon as possible</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>More than 3 months</option></select></label><label class="field-label">Reference links <small>(optional)</small><input name="Reference links" type="url" placeholder="https://example.com"></label></div>
+          <div class="form-step" data-step="3"><div class="step-count">STEP 04 / 04</div><h3>How can I reach you?</h3><p class="step-help">I'll use these details to follow up about your project.</p><label class="field-label">Your name <span>*</span><input name="Client name" type="text" placeholder="Full name" autocomplete="name" required></label><label class="field-label">Email address <span>*</span><input name="Client email" type="email" placeholder="you@example.com" autocomplete="email" required></label><label class="field-label">Phone / Messenger <small>(optional)</small><input name="Phone or Messenger" type="text" placeholder="Your preferred contact detail"></label><label class="field-label">Best way to contact you</label><select name="Preferred contact"><option>Email</option><option>Phone call</option><option>Text / SMS</option><option>Messenger</option></select><label class="consent"><input type="checkbox" name="Contact consent" value="Yes" required><span>I agree to be contacted about this project inquiry. <b>*</b></span></label></div>
+          <div class="form-controls"><button type="button" class="back-btn" id="backBtn" disabled>← Back</button><span id="stepStatus">01 / 04</span><button type="button" class="button button-primary next-btn" id="nextBtn">Continue <span>→</span></button><button type="submit" class="button button-primary submit-btn" id="submitBtn" hidden>Send inquiry <span>↗</span></button></div>
+          <p class="form-footnote">Your details are used only to respond to this inquiry. Please don't include passwords or sensitive information.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a><span>DESIGNED TO MAKE IDEAS REAL.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> NEXORA. BUILT WITH INTENTION.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
